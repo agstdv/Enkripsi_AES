@@ -1,0 +1,292 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #7ab2d3;
+    color: #333;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 20%;
+    background-color: #EEF7FF;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.logo img {
+    width: 120px;
+    margin-bottom: 20px;
+}
+
+.menu {
+    list-style: none;
+    width: 100%;
+}
+
+.menu li {
+    margin-bottom: 20px;
+}
+
+.menu a {
+    text-decoration: none;
+    font-size: medium;
+    color: #333;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 10px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.menu a i {
+    margin-right: 10px;
+}
+
+.menu a:hover,
+.menu a.active {
+    color: #004460;
+    transform: scale(1.05);
+    background-color: #cdcdcdd0;
+}
+
+/* Main Content */
+.main-content {
+    flex-grow: 1;
+    padding: 20px;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-content h1 {
+    color: #fff;
+    font-size: x-large;
+}
+
+.main-content h2 {
+    color: #fff;
+    font-size: medium;
+}
+
+.breadcrumb {
+    text-align: end;
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.upload-button {
+    display: inline-block;
+    cursor: pointer;
+    width: 125px;
+    height: 30px;
+    background-color: #fff;
+    color: #005c78;
+    text-align: left;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 650;
+    margin-bottom: 10px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.upload-button:hover {
+    background-color: #EEF7FF;
+    color: rgb(185, 3, 3);
+    transform: scale(1.05);
+}
+
+/* Data Table */
+.data-table {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-top: 10px;
+}
+
+.table-controls {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.search-bar {
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 10px;
+}
+
+table th,
+table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+table th {
+    background-color: #7ab2d3;
+    color: #fff;
+}
+
+/* Button Styles */
+button {
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-hapus {
+    background-color: #d9534f;
+    color: #fff;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+.btn-hapus:hover {
+    background-color: #8c2420;
+}
+
+.btn-edit {
+    background-color: #ffc107;
+    color: #fff;
+}
+
+.btn-edit:hover {
+    background-color: #ff9807;
+}
+
+/* Footer Styles */
+footer {
+    margin-top: 20px;
+    font-size: 12px;
+    text-align: center;
+    color: #fff;
+}
+
+/* Modal Content */
+.modal {
+    display: none;
+    /* Modal hidden by default */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 10px;
+    /* For responsive spacing */
+}
+
+.modal-content {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 500px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Modal Title */
+.modal-content h2,
+.modal-content h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Styling for inputs */
+.modal-content input[type="text"],
+.modal-content input[type="date"],
+.modal-content input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    /* Meningkatkan padding untuk ruang yang lebih baik */
+    margin-bottom: 15px;
+    /* Menambahkan margin bawah untuk jarak antar elemen */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    /* Menetapkan ukuran font untuk konsistensi */
+}
+
+
+/* Button Styles */
+.buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.buttons button {
+    padding: 10px 20px;
+    font-size: 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.buttons button[type="button"] {
+    background-color: #d9534f;
+    color: #fff;
+}
+
+.buttons button[type="button"]:hover {
+    background-color: #8c2420;
+}
+
+.buttons button[type="submit"] {
+    background-color: #77b0a7;
+    color: white;
+}
+
+.buttons button[type="submit"]:hover {
+    background-color: #3a8e80;
+}
+
+/* Close button for modal */
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
